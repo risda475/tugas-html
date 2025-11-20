@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contoh: Menambah Warna pada Sel dan Baris</title>
+
+  <style>
+    /* Gaya dasar tabel */
+    table {
+      border-collapse: collapse;
+      width: 90%;
+      max-width: 800px;
+      margin: 24px auto;
+      font-family: Arial, sans-serif;
+    }
+    th, td {
+      border: 1px solid #bbb;
+      padding: 10px 12px;
+      text-align: left;
+    }
+    caption {
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    /* 1) Warna per-kelas untuk sel (cell) */
+    .cell-red { background-color: #ffdddd; }     /* latar merah muda */
+    .cell-green { background-color: #ddffdd; }   /* latar hijau muda */
+    .cell-blue { background-color: #dde8ff; }    /* latar biru muda */
+    .cell-highlight { background-color: #fff3b0; color: #333; }
+
+    /* 2) Warna baris dengan memberi class ke <tr> */
+    .row-odd { background-color: #f8f8f8; }      /* baris ganjil (alternatif) */
+    .row-important { background-color: #ffe7e7; }
+
+    /* 3) Zebra striping otomatis menggunakan nth-child */
+    tbody tr:nth-child(odd)  { background-color: #fcfcfc; }
+    tbody tr:nth-child(even) { background-color: #f0f6ff; }
+
+    /* 4) Efek hover baris (bagus untuk interaksi) */
+    tbody tr:hover {
+      background-color: #fff2c2; /* saat kursor di atas baris */
+      cursor: pointer;
+    }
+
+    /* 5) Styling untuk header */
+    thead th {
+      background-color: #1565c0;
+      color: white;
+    }
+
+    /* Responsif sederhana */
+    @media (max-width: 520px) {
+      table { width: 98%; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center;">Menambahkan Warna pada Sel dan Baris (Contoh)</h1>
+
+  <table>
+    <caption>Daftar Buah & Harga</caption>
+
+    <thead>
+      <tr>
+        <th>Nama</th>
+        <th>Kategori</th>
+        <th>Harga (Rp)</th>
+        <th>Keterangan</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <!-- Menggunakan kelas pada TR (warna seluruh baris) -->
+      <tr class="row-important">
+        <td>Apel</td>
+        <td class="cell-red">Buah Lokal</td>
+        <td>15.000</td>
+        <td class="cell-highlight">Stok terbatas</td>
+      </tr>
+
+      <!-- Tidak memberi class pada TR — zebra striping via nth-child -->
+      <tr>
+        <!-- Memberi warna khusus hanya pada SEL -->
+        <td class="cell-green">Pisang</td>
+        <td>Buah Tropis</td>
+        <td class="cell-blue">8.000</td>
+        <td>Segar</td>
+      </tr>
+
+      <!-- Inline style: cepat dan langsung (tidak direkomendasikan untuk banyak penggunaan) -->
+      <tr>
+        <td style="background-color:#fde2e2;">Jeruk</td>
+        <td>Buah Sitrus</td>
+        <td style="background-color:#e7f5ff;">12.000</td>
+        <td>Manis</td>
+      </tr>
+
+      <!-- Contoh header sel (th) di body -->
+      <tr class="row-odd">
+        <td>Melon</td>
+        <td>Buah Musiman</td>
+        <td>20.000</td>
+        <td class="cell-blue">Daging tebal</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="text-align:center; color:#555;">
+    Tips: gunakan <code>class</code> untuk gaya yang konsisten, hindari style inline jika ingin mudah perawatan.
+  </p>
+
+</body>
+</html>

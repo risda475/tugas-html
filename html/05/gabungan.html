@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Garis Teks, Coret, dan Pangkat</title>
+  <style>
+    /* Cara modern dengan CSS */
+    .garis-bawah { text-decoration: underline; }
+    .garis-atas  { text-decoration: overline; }
+    .tercoret    { text-decoration: line-through; }
+  </style>
+</head>
+<body>
+  <h1>Contoh Garis Teks, Coret, dan Pangkat</h1>
+
+  <h2>1) Garis pada Teks</h2>
+  <p>
+    <!-- Cara cepat dengan tag <u> (underline) -->
+    Teks <u>garis bawah</u> dengan tag <code>&lt;u&gt;</code>.
+  </p>
+  <p>
+    <!-- Cara yang direkomendasikan: pakai CSS -->
+    Teks <span class="garis-bawah">garis bawah (CSS)</span> dan
+    <span class="garis-atas">garis atas/overline (CSS)</span>.
+  </p>
+
+  <hr>
+
+  <h2>2) Teks Tercoret (Strikethrough)</h2>
+  <p>
+    <!-- Gunakan <del> untuk makna "dihapus/diganti" (lebih semantik) -->
+    Harga lama: <del>Rp50.000</del> &rarr; Harga baru: Rp35.000
+  </p>
+  <p>
+    <!-- Atau via CSS -->
+    Teks ini <span class="tercoret">tercoret (CSS)</span>.
+  </p>
+
+  <hr>
+
+  <h2>3) Pangkat (Superscript)</h2>
+  <p>
+    Rumus luas persegi: s<sup>2</sup><br>
+    Contoh matematika: 10<sup>3</sup> = 1000
+  </p>
+
+  <hr>
+
+  <!-- Opsional: Subscript (indeks bawah) untuk rumus kimia -->
+  <h3>Bonus: Indeks Bawah (Subscript)</h3>
+  <p>
+    Rumus kimia air: H<sub>2</sub>O<br>
+    Koordinat: x<sub>1</sub>, y<sub>2</sub>
+  </p>
+
+  <hr>
+
+  <h3>Ringkasan Tag yang Dipakai</h3>
+  <ul>
+    <li><code>&lt;u&gt;</code> : garis bawah (underline) cepat.</li>
+    <li><code>&lt;del&gt;</code> : teks dicoret (makna “diubah/dihapus”).</li>
+    <li><code>&lt;sup&gt;</code> : pangkat (superscript).</li>
+    <li><code>&lt;sub&gt;</code> : indeks bawah (subscript).</li>
+    <li>CSS <code>text-decoration</code> : <em>underline</em>, <em>overline</em>, <em>line-through</em>.</li>
+  </ul>
+</body>
+</html>

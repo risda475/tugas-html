@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Menggabungkan Sel Tabel</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>Contoh Menggabungkan Sel Tabel</h2>
+    <table>
+        <tr>
+            <th rowspan="2">No</th> <!-- digabung ke bawah -->
+            <th colspan="2">Nama</th> <!-- digabung ke samping -->
+            <th rowspan="2">Kelas</th>
+        </tr>
+        <tr>
+            <th>Depan</th>
+            <th>Belakang</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Budi</td>
+            <td>Setiawan</td>
+            <td>10A</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Siti</td>
+            <td>Aisyah</td>
+            <td>10B</td>
+        </tr>
+    </table>
+</body>
+</html>
+
